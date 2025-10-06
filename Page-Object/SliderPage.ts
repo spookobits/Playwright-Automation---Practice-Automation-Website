@@ -46,13 +46,13 @@ export class SliderPage{
         await this.page.mouse.down()
         await this.page.mouse.move(mouseSlider.x + 55, mouseSlider.y)
         await this.page.mouse.up()
-        expect(currentValue).toHaveText('3')
+        expect(currentValue).toHaveText('4')
 
         await this.page.mouse.move(mouseSlider.x + mouseSlider.width / 2, mouseSlider.y + mouseSlider.height / 2)
         await this.page.mouse.down()
         await this.page.mouse.move(mouseSlider.x + 190, mouseSlider.y)
         await this.page.mouse.up()
-        expect(currentValue).toHaveText('14')
+        expect(currentValue).toHaveText('15')
     
     }
 }

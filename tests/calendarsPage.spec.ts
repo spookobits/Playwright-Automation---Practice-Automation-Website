@@ -11,4 +11,5 @@ test('Selecting a Date in Calendars Page', async ({page}) => {
     await onCalendarPage.selectingADateMonthAndYear()
     await onCalendarPage.selectingFutureDateMonthAndYearUsingMonthYearPicker()
     await onCalendarPage.selectingPreviousDateMonthAndYearUsingMonthYearPicker()
+    await onCalendarPage.selectingFutureDateAndMonthUsingNextButton()
 })
